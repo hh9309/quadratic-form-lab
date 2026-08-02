@@ -1,0 +1,8 @@
+{
+  "name": "Quadratic Form Lab",
+  "description": "Visualize the transition from high school completing the square to university quadratic form theory with interactive geometry and AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
